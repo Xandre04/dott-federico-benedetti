@@ -12,7 +12,6 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Dott. Federico Benedetti | Psicologo e Psicoterapeuta">
 <meta property="og:description" content="Uno spazio di ascolto per adolescenti, adulti e coppie. In studio a Pordenone e Porcia, oppure online.">
-<!-- se il sito passa a un dominio proprio, aggiornare questi indirizzi, robots.txt e sitemap.xml -->
 <link rel="canonical" href="https://benedettifederico.it/">
 <meta property="og:url" content="https://benedettifederico.it/">
 <meta property="og:image" content="https://benedettifederico.it/img/seduta.jpg">
@@ -22,24 +21,97 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%235d6c46'/><text x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23fbf7ef'>FB</text></svg>">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "Dott. Federico Benedetti, Psicologo e Psicoterapeuta",
-  "url": "https://benedettifederico.it/",
-  "image": "https://benedettifederico.it/img/ritratto.jpg",
-  "description": "Psicoterapia cognitivo-costruttivista per adolescenti, adulti e coppie. In studio a Pordenone e Porcia, oppure online.",
-  "telephone": "+393926814583",
-  "email": "federico.benedetti86@gmail.com",
-  "priceRange": "60-80 €",
-  "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "14:30", "closes": "18:30"}
-  ],
-  "vatID": "01724880933",
-  "areaServed": ["Pordenone", "Porcia"],
-  "location": [
-    {"@type": "Place", "name": "Studio di Pordenone", "address": {"@type": "PostalAddress", "streetAddress": "Piazza Risorgimento 21", "postalCode": "33170", "addressLocality": "Pordenone", "addressRegion": "PN", "addressCountry": "IT"}},
-    {"@type": "Place", "name": "Studio di Porcia", "address": {"@type": "PostalAddress", "streetAddress": "Via della Fornace 13", "postalCode": "33080", "addressLocality": "Porcia", "addressRegion": "PN", "addressCountry": "IT"}}
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://benedettifederico.it/#federico",
+   "name": "Federico Benedetti",
+   "honorificPrefix": "Dott.",
+   "jobTitle": "Psicologo e psicoterapeuta",
+   "image": "https://benedettifederico.it/img/ritratto.jpg",
+   "url": "https://benedettifederico.it/",
+   "sameAs": [
+    "https://www.guidapsicologi.it/procard/dott-federico-benedetti"
+   ]
+  },
+  {
+   "@type": "MedicalBusiness",
+   "@id": "https://benedettifederico.it/#pordenone",
+   "name": "Dott. Federico Benedetti - Pordenone",
+   "url": "https://benedettifederico.it/",
+   "image": "https://benedettifederico.it/img/seduta.jpg",
+   "description": "Psicoterapia cognitivo-costruttivista per adolescenti, adulti e coppie, in studio oppure online.",
+   "telephone": "+393926814583",
+   "email": "federico.benedetti86@gmail.com",
+   "priceRange": "60-80 €",
+   "vatID": "01724880933",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Piazza Risorgimento 21",
+    "postalCode": "33170",
+    "addressLocality": "Pordenone",
+    "addressRegion": "PN",
+    "addressCountry": "IT"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "14:30",
+     "closes": "18:30"
+    }
+   ],
+   "employee": {
+    "@id": "https://benedettifederico.it/#federico"
+   }
+  },
+  {
+   "@type": "MedicalBusiness",
+   "@id": "https://benedettifederico.it/#porcia",
+   "name": "Dott. Federico Benedetti - Porcia",
+   "url": "https://benedettifederico.it/",
+   "image": "https://benedettifederico.it/img/seduta.jpg",
+   "description": "Psicoterapia cognitivo-costruttivista per adolescenti, adulti e coppie, in studio oppure online.",
+   "telephone": "+393926814583",
+   "email": "federico.benedetti86@gmail.com",
+   "priceRange": "60-80 €",
+   "vatID": "01724880933",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via della Fornace 13",
+    "postalCode": "33080",
+    "addressLocality": "Porcia",
+    "addressRegion": "PN",
+    "addressCountry": "IT"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "14:30",
+     "closes": "18:30"
+    }
+   ],
+   "employee": {
+    "@id": "https://benedettifederico.it/#federico"
+   }
+  }
+ ]
 }
 </script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}</style></noscript>
@@ -112,6 +184,8 @@ nav{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-c
 .chip{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--olive)}
 .chip i{font-size:1rem}
 .hero h1{font-size:clamp(3.4rem,10vw,8rem);color:var(--olive);margin:14px 0 8px;line-height:1}
+.hero h1 .word,.hero h1 .place{display:block}
+.hero h1 .place{font-size:clamp(1.55rem,3.4vw,2.5rem);letter-spacing:-.01em;line-height:1.2;margin:10px 0 14px}
 .hero p{margin:0 auto 28px;font-size:1.12rem;font-weight:500;color:var(--ink)}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 
@@ -207,6 +281,7 @@ blockquote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);line-heig
 .score{font-family:var(--serif);font-size:7rem;line-height:1;color:var(--olive);font-variant-numeric:tabular-nums}
 .themes{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;border-bottom:1px solid var(--line)}
 .themes div{border-top:1px solid var(--line);padding:24px 0 26px}
+.themes div:last-child{grid-column:1/-1}
 .themes i{font-size:1.6rem;color:var(--clay)}
 .themes strong{display:block;margin:6px 0 4px;font-family:var(--serif);font-weight:400;font-size:1.3rem}
 .themes p{font-size:.95rem}
@@ -233,6 +308,11 @@ blockquote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);line-heig
 .info a{color:var(--ink)}
 .info span{color:var(--muted)}
 .info a{text-underline-offset:3px}
+.band-clay .urgent{margin-top:20px;font-size:.92rem}
+.urgent a{font-weight:600}
+/* area di tocco piu' alta senza spostare il testo */
+.info p a{display:inline-block;padding:10px 0;margin:-6px 0 -10px}
+@media (max-width:480px){.info a[href^="mailto"]{font-size:.9rem}}
 .info .map{font-size:.88rem;color:var(--clay);font-weight:600}
 
 footer{background:var(--olive-dk);color:color-mix(in srgb,var(--olive-ink) 75%,transparent);padding:32px 0;font-size:.85rem}
@@ -280,6 +360,7 @@ footer{padding:64px 0 28px}
 footer .fcols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:48px;align-items:start}
 footer h4{font-size:1rem;color:var(--olive-ink);margin-bottom:12px;font-weight:600}
 footer .fcols a:not(.brand){display:block;text-decoration:none;padding:4px 0}
+@media (max-width:900px){footer .fcols a:not(.brand),footer .fbottom a{padding:10px 0}}
 footer .fcols a:not(.brand):hover{color:var(--olive-ink)}
 footer p{color:inherit;margin-top:14px;max-width:32ch}
 footer h4+p{margin-top:0}
@@ -356,6 +437,7 @@ body::before{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;op
   @keyframes fade{from{opacity:0}}
   .hero-card .chip,.hero-card p,.hero-card .ctas{animation:hero-in 1s var(--ease) both}
   .hero-card .chip{animation-delay:.25s}
+  .hero h1 .place{animation:hero-in 1s var(--ease) .75s both}
   .hero-card p{animation-delay:.9s}
   .hero-card .ctas{animation-delay:1.05s}
   @keyframes hero-in{from{opacity:0;transform:translateY(24px)}}
@@ -555,8 +637,8 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
   <div class="hero-card">
     <img src="img/studio-divano-1600.webp" srcset="img/studio-divano-900.webp 900w, img/studio-divano-1600.webp 1600w" sizes="100vw" alt="Lo studio: divano, tappeti, piante e acquerelli alle pareti" width="1600" height="1198" fetchpriority="high">
     <div>
-      <h1>Psicoterapia</h1>
-      <p>Uno spazio di ascolto per adolescenti, adulti e coppie. In studio a Pordenone e Porcia, oppure online.</p>
+      <h1><span class="word">Psicoterapia</span> <span class="place">a Pordenone e Porcia</span></h1>
+      <p>Uno spazio di ascolto per adolescenti, adulti e coppie, in studio oppure online.</p>
       <div class="ctas">
         <a class="btn" href="#contatti">Prenota un colloquio</a>
         <a class="btn ghost" href="#chi-sono">Chi sono</a>
@@ -663,7 +745,7 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
       <div class="fact reveal"><i class="ph-light ph-armchair"><svg aria-hidden="true" focusable="false"><use href="#i-armchair"/></svg></i><strong>In studio</strong><span>Pordenone e Porcia</span></div>
       <div class="fact reveal"><i class="ph-light ph-video-camera"><svg aria-hidden="true" focusable="false"><use href="#i-video-camera"/></svg></i><strong>Online o al telefono</strong><span>Ovunque tu sia</span></div>
       <div class="fact reveal"><i class="ph-light ph-calendar-blank"><svg aria-hidden="true" focusable="false"><use href="#i-calendar-blank"/></svg></i><strong>Dal lunedì al sabato</strong><span>14:30 - 18:30, su appuntamento</span></div>
-      <div class="fact price reveal"><span>A seduta</span><strong>60-80 €</strong><span>Detraibile come spesa sanitaria</span></div>
+      <div class="fact price reveal"><span>A seduta</span><strong>60-80 €</strong><span>Detraibile con pagamento tracciabile</span></div>
     </div>
   </div>
 </section>
@@ -697,7 +779,6 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
     <div class="themes">
       <div class="reveal"><strong>Ascolto e nessun giudizio</strong><p>Il tema più ricorrente, fin dal primo incontro.</p></div>
       <div class="reveal"><strong>Un altro punto di vista</strong><p>Domande che aiutano a vedere le cose diversamente.</p></div>
-      <div class="reveal"><strong>Risultati concreti</strong><p>Miglioramenti percepiti già dopo poche sedute.</p></div>
       <div class="reveal"><strong>Studio accogliente</strong><p>Ambiente confortevole, facile da raggiungere, con parcheggio.</p></div>
     </div>
   </div>
@@ -716,11 +797,12 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
       <details name="faq" open><summary>Come si svolge il primo colloquio?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>È un incontro per conoscerci. Mi racconti cosa ti porta qui, con le parole che vuoi, e capiamo insieme se e come posso esserti utile. Non serve prepararsi.</p></details>
       <details name="faq"><summary>Quanto dura una seduta e ogni quanto ci si vede?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Una seduta dura circa 50 minuti. Di solito ci si vede una volta alla settimana, ma la frequenza si decide insieme in base al percorso e alle tue esigenze.</p></details>
       <details name="faq"><summary>Quello che dico resta riservato?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Sì. Come psicologo sono tenuto al segreto professionale dal Codice Deontologico: ciò che emerge nei colloqui resta tra noi.</p></details>
-      <details name="faq"><summary>Quanto costa?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Tra 60 e 80 € a seduta, in base al tipo di percorso. Rilascio regolare fattura, detraibile come spesa sanitaria.</p></details>
+      <details name="faq"><summary>Quanto costa?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Tra 60 e 80 € a seduta, in base al tipo di percorso. Rilascio regolare fattura, detraibile come spesa sanitaria se il pagamento è tracciabile, per esempio con bonifico o carta.</p></details>
       <details name="faq"><summary>Come funzionano i colloqui online?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>In videochiamata o al telefono, all'orario concordato. Ti servono solo un posto tranquillo dove parlare liberamente e una connessione stabile.</p></details>
       <!-- TODO: da confermare quale bonus (nazionale, regionale, universitario) e le condizioni -->
       <details name="faq"><summary>Posso usare il bonus psicologo?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Aderisco al bonus psicologo per studenti. Scrivimi e verifichiamo insieme se puoi usarlo e come attivarlo.</p></details>
       <details name="faq"><summary>Serve la prescrizione del medico?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>No. Puoi contattarmi direttamente, senza impegnativa.</p></details>
+      <details name="faq"><summary>Come funziona per i minorenni?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Per iniziare un percorso con chi ha meno di 18 anni serve il consenso di entrambi i genitori, o di chi esercita la responsabilità genitoriale. Se la situazione in famiglia è particolare, scrivimi e vediamo insieme come procedere.</p></details>
       <details name="faq"><summary>Che differenza c'è tra psicologo e psicoterapeuta?<i class="ph-light ph-plus"><svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></i></summary><p>Lo psicologo offre sostegno, consulenza e valutazione. Lo psicoterapeuta ha in più una specializzazione di quattro anni che abilita alla cura dei disturbi psicologici. Io sono entrambi.</p></details>
     </div>
   </div>
@@ -752,9 +834,10 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
         <tr><th>Dal lunedì al sabato</th><td>14:30 - 18:30</td></tr>
         <tr><th>Domenica</th><td>Chiuso</td></tr>
       </table><span>Su appuntamento</span></div></div>
-      <div><i class="ph-light ph-map-pin"><svg aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg></i><p><strong>Studio di Pordenone</strong><span>Piazza Risorgimento 21, 33170 Pordenone</span><br><a class="map" href="https://www.google.com/maps/search/?api=1&query=Piazza+Risorgimento+21+Pordenone" target="_blank" rel="noopener">Apri la mappa</a></p></div>
-      <div><i class="ph-light ph-map-pin"><svg aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg></i><p><strong>Studio di Porcia</strong><span>Via della Fornace 13, 33080 Porcia (PN)</span><br><a class="map" href="https://www.google.com/maps/search/?api=1&query=Via+della+Fornace+13+Porcia" target="_blank" rel="noopener">Apri la mappa</a></p></div>
+      <div><i class="ph-light ph-map-pin"><svg aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg></i><p><strong>Studio di Pordenone</strong><span>Piazza Risorgimento 21, 33170 Pordenone</span><br><a class="map" href="https://www.google.com/maps/search/?api=1&query=Dott.+Federico+Benedetti+Piazza+Risorgimento+21+Pordenone" target="_blank" rel="noopener">Apri la mappa</a></p></div>
+      <div><i class="ph-light ph-map-pin"><svg aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg></i><p><strong>Studio di Porcia</strong><span>Via della Fornace 13, 33080 Porcia (PN)</span><br><a class="map" href="https://www.google.com/maps/search/?api=1&query=Dott.+Federico+Benedetti+Via+della+Fornace+13+Porcia" target="_blank" rel="noopener">Apri la mappa</a></p></div>
       </div>
+      <p class="urgent">Questo sito non è un servizio di emergenza. Se tu o qualcun altro siete in pericolo, chiama il <a href="tel:112">112</a>.</p>
       <button class="form-toggle" type="button" aria-controls="modulo" aria-expanded="false">Oppure scrivimi un messaggio</button>
     </div>
     <form class="form reveal" id="modulo">
@@ -857,9 +940,9 @@ document.querySelectorAll('.reveal').forEach(el => {
 
 if (motion) {
   // titolo che entra lettera per lettera
-  const h1 = document.querySelector('.hero h1'), t = h1.textContent;
-  h1.setAttribute('aria-label', t);
-  h1.innerHTML = [...t].map((c, i) => `<span class="ch" aria-hidden="true" style="--c:${i}">${c}</span>`).join('');
+  const h1 = document.querySelector('.hero h1'), word = h1.querySelector('.word'), t = word.textContent;
+  h1.setAttribute('aria-label', h1.textContent);
+  word.innerHTML = [...t].map((c, i) => `<span class="ch" aria-hidden="true" style="--c:${i}">${c}</span>`).join('');
 
   // il voto conta da 0 a 4,9
   const score = document.querySelector('.score');
